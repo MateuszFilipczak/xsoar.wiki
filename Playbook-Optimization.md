@@ -8,3 +8,6 @@
 ## Classification & Mapping
 - Use mapping when possible (Incident Mapper, Task Mapping)
 - When possible avoid using `setIncident` command in playbook
+
+## Sub-playbooks
+- Encapsulate set of task into the small playbooks to avoid big structures.
