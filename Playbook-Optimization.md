@@ -11,3 +11,6 @@
 
 ## Sub-playbooks
 - Encapsulate set of task into the small playbooks to avoid big structures.
+
+## Big objects
+- Use `getInvPlaybookMetaData` task to identify large objects in the executed playbook. Use in **Work Plan** section.
